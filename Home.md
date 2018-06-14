@@ -12,8 +12,8 @@ The goal of this project is to come up with a process and a technical platform s
 
 ## Content
 
-- [Prerequisites](../Prerequisites). Description of the environment we are targeting.
-- [Stakeholders](../Stakeholders). Describes parties involved in the service delivery process.
+- [Prerequisites](Prerequisites). Description of the environment we are targeting.
+- [Stakeholders](Stakeholders). Describes parties involved in the service delivery process.
 - Components. Describes each component of a service delivery process.
   - [Development](Development)
   - [Packaging](Packaging)
