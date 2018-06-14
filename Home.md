@@ -7,13 +7,19 @@ The goal of this project is to come up with a process and a technical platform s
 1. Start with basic checklists for each of steps.
 2. Identify low hanging fruits: what steps could be digitalised first.
 3. Identify first projects to serve as pilots (incl. development of the current service delivery pipeline).
-4. Iterate with smaller steps with a goal to drop any manual steps in the process. 
+4. Iterate with smaller steps with a goal to drop any manual steps in the process.
+5. Code over descriptions, working over ideal.
 
 ## Content
 
-- Prerequisites: description of the environment we are targeting
-- Stakeholders: describes parties involved in the service delivery process
+- [Prerequisites](../Prerequisites): description of the environment we are targeting
+- [Stakeholders](../Stakeholders): describes parties involved in the service delivery process
 - Components: describes each component of a service delivery process.
+  - [Development](Development)
+  - [Packaging](Packaging)
+  - [Deployment](Deployment)
+  - [Operations](Operations)
+  - [Dashboard](Dashboard)
 
 ## Literature
 
