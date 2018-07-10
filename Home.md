@@ -27,3 +27,4 @@ The goal of this project is to come up with a process and a technical platform s
 * https://about.gitlab.com/2017/10/04/devops-strategy/
 * https://opensourceinfra.org/ -- for potential technical stacks
 * https://martinfowler.com/articles/distributed-objects-microservices.html
+* https://www.spinnaker.io/concepts/pipelines/
